@@ -1,0 +1,15 @@
+{
+  "id": "search",
+  "name": "搜索模块 · musicdl 服务",
+  "description": "独立进程的音乐搜索/下载服务，端口 34115，只被音乐模块或控制台调用，不内嵌进界面。",
+  "kind": "exe",
+  "order": 3,
+  "path": "phoenix-musicdl-server.exe",
+  "args": [
+    "--port",
+    "34115"
+  ],
+  "healthUrl": "http://127.0.0.1:34115/health",
+  "name_en": "Search module · musicdl service",
+  "description_en": "Standalone music search/download service on port 34115, called only by the music module or console, never embedded in the UI."
+}

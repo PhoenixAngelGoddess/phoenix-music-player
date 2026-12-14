@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+  <title>Phoenix Sub Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="emblem"><img src="../assets/phoenix-emblem.png" alt="Phoenix" /></div>
+
+  <main>
+    <header>
+      <div class="mark">凤</div>
+      <div>
+        <h1 id="brand">PHOENIX SUB PLAYER</h1>
+        <div class="sub" id="sub"></div>
+      </div>
+      <div class="engine" id="engine"></div>
+    </header>
+
+    <section class="standby" id="standby">
+      <h2 id="standby-title"></h2>
+      <p class="hint" id="standby-hint"></p>
+      <div class="drop" id="drop">
+        <div class="ring"></div>
+        <div class="drop-text" id="drop-hint"></div>
+        <div class="row">
+          <button class="primary" id="btn-open"></button>
+          <button class="ghost" id="btn-settings"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="playing hidden" id="playing">
+      <div class="now">
+        <div class="label" id="playing-label"></div>
+        <div class="file" id="file-name"></div>
+        <div class="meta" id="file-meta"></div>
+      </div>
+      <div class="row controls">
+        <button class="ghost" data-act="back10"></button>
+        <button class="primary" data-act="togglePause"></button>
+        <button class="ghost" data-act="forward10"></button>
+        <button class="ghost" data-act="fullscreen"></button>
+        <button class="ghost danger" data-act="stop"></button>
+      </div>
+      <div class="row tracks">
+        <label><span id="lbl-audio"></span><select id="sel-audio"></select></label>
+        <label><span id="lbl-sub"></span><select id="sel-sub"></select></label>
+      </div>
+      <div class="row">
+        <button class="ghost" id="btn-open-2"></button>
+      </div>
+    </section>
+
+    <section class="settings hidden" id="settings">
+      <h2 id="settings-title"></h2>
+      <label class="field"><span id="lbl-hwdec"></span>
+        <select id="cfg-hwdec">
+          <option value="auto-safe" id="opt-hw-auto"></option>
+          <option value="auto" id="opt-hw-hw"></option>
+          <option value="no" id="opt-hw-no"></option>
+        </select>
+      </label>
+      <label class="field check"><input type="checkbox" id="cfg-hdr" /> <span id="lbl-hdr"></span></label>
+      <label class="field check"><input type="checkbox" id="cfg-spdif" /> <span id="lbl-spdif"></span></label>
+      <label class="field check"><input type="checkbox" id="cfg-subauto" /> <span id="lbl-subauto"></span></label>
+      <label class="field"><span id="lbl-cache"></span><input type="number" id="cfg-cache" min="5" max="300" step="5" /></label>
+      <div class="row">
+        <button class="primary" id="btn-apply"></button>
+        <button class="ghost" id="btn-config-dir"></button>
+        <button class="ghost" id="btn-about"></button>
+      </div>
+      <p class="note" id="phase-note"></p>
+    </section>
+
+    <section class="about hidden" id="about">
+      <h2 id="about-title"></h2>
+      <p class="note" id="about-note"></p>
+      <ul id="about-list"></ul>
+    </section>
+
+    <footer>
+      <span id="roadmap"></span>
+      <span>Copyright (c) 2026 Phoenix Studio</span>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+PHOENIX STUDIO — 上游项目与开源许可总表 / Upstream projects and licenses
+========================================================================
+
+本文件由 Phoenix Studio 随安装包分发，用于履行各上游项目的署名与许可声明义务。
+This file ships with every Phoenix Studio build to satisfy attribution and
+license-notice obligations of the upstream projects listed below.
+
+产品 / Products
+  Phoenix Music Player  （音乐模块 / music module）
+  Phoenix Sub Player    （视频模块 / video module）
+  Phoenix Console       （主控台 / launcher console）
+
+发布方 / Publisher
+  Phoenix Studio · 2026
+
+----------------------------------------------------------------
+1. LX Music Desktop — Apache License 2.0
+   https://github.com/lyswhut/lx-music-desktop
+   Copyright (c) lyswhut（落雪无痕）
+   用途：Phoenix Music Player 的代码基座（修改版本）。
+   Usage: base of Phoenix Music Player (modified version).
+   许可全文：Apache-2.0-lx-music.txt
+
+2. LX Music Mobile — Apache License 2.0
+   https://github.com/lyswhut/lx-music-mobile
+   Copyright (c) lyswhut（落雪无痕）
+   用途：移动端代码基础，本期未随 Windows 包分发。
+   Usage: mobile code base; not bundled in this Windows release.
+   许可全文：Apache-2.0-lx-music.txt
+
+3. Any Listen — AGPL-3.0 及附加条款（禁止任何商业用途）
+   https://github.com/any-listen/any-listen
+   Copyright (c) any-listen
+   用途：本项目不包含、不修改、不分发其代码，仅预留对接用户自建服务的接口。
+   Usage: no code bundled or modified; only an optional client-side hook to a
+   user-hosted service.
+   注意：其 LICENSE 在 AGPL-3.0 基础上附加“未经原作者书面许可，不得用于任何
+   商业目的；任何直接或间接产生收入的使用均被禁止”。本项目为永久免费的个人
+   使用软件，不产生收入，符合该条款；任何二次分发者须自行确认合规。
+   许可全文：AnyListen-LICENSE.txt
+
+4. musicdl — PolyForm Noncommercial License 1.0.0
+   https://github.com/CharlesPikachu/musicdl
+   Copyright (c) CharlesPikachu
+   用途：以独立本地进程提供搜索与下载能力，仅限非商业用途。
+   Usage: separate local process for search/download, non-commercial only.
+   许可全文：PolyForm-Noncommercial-1.0.0-musicdl.txt
+
+5. Transub Player — 仓库未声明许可证（保留所有权利）
+   https://github.com/dlsandy/Transub-Player
+   Copyright (c) dlsandy
+   用途：仅作交互与功能设计参考，本项目未复制、未修改、未分发其任何源码。
+   Usage: design reference only. No source code copied, modified or redistributed.
+   说明：因其未授予修改与分发许可，视频模块改用 mpv 内核自行实现。
+
+6. mpv — GNU General Public License v2.0 or later
+   https://github.com/mpv-player/mpv
+   用途：Phoenix Sub Player 的播放内核（独立子进程，未修改）。
+   Usage: playback engine of Phoenix Sub Player, unmodified separate process.
+   许可全文：GPL-2.0-mpv.txt
+
+7. mpv-winbuild-cmake — GNU General Public License v2.0 or later
+   https://github.com/shinchiro/mpv-winbuild-cmake
+   用途：上述 mpv 的 Windows 预编译构建来源。
+   Usage: prebuilt Windows build source of the mpv binary above.
+
+8. Electron — MIT License
+   https://github.com/electron/electron
+   Copyright (c) Electron contributors / OpenJS Foundation
+   用途：全部三个模块的桌面运行时。
+   许可全文：MIT-electron.txt
+
+9. FFmpeg — LGPL-2.1 or later（本构建中的部分组件为 GPL）
+   https://ffmpeg.org
+   说明：随 mpv 二进制一同分发，未单独修改。源码可从 https://ffmpeg.org/download.html
+   获取。Sources available from the URL above; the binary is redistributed
+   unmodified as part of mpv.
+
+----------------------------------------------------------------
+修改声明 / Modification notice
+  Phoenix Music Player 是基于 LX Music Desktop 的修改版本，与原作者 lyswhut
+  无隶属关系，亦未获得其背书或推荐。修改内容：黑金凤凰视觉主题、模块化控制台、
+  本地搜索服务接入、语言在构建期锁定、视频模块唤起链路。
+  Phoenix Music Player is a modified version of LX Music Desktop, not affiliated
+  with or endorsed by the original author.
+
+  各上游项目的完整许可证原文见本目录下对应文件。如与上游最新版本存在差异，
+  以上游仓库当前发布的 LICENSE 为准。
+  Full license texts are provided in this folder; where they differ from the
+  latest upstream release, the LICENSE in the upstream repository prevails.

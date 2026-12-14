@@ -1,0 +1,11 @@
+{
+  "id": "video",
+  "name": "视频模块 · Phoenix Sub Player",
+  "description": "独立进程、独立窗口、独立配置。mpv/FFmpeg 解码内核，支持 2K/4K/8K、HDR、杜比音频与多音轨，硬解失败自动降级软解。",
+  "kind": "exe",
+  "order": 2,
+  "path": "",
+  "args": [],
+  "name_en": "Video module · Phoenix Sub Player",
+  "description_en": "Separate process, window and config. mpv/FFmpeg decoding core with 2K/4K/8K, HDR, Dolby audio and multi-track support; falls back to software decoding automatically."
+}

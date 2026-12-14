@@ -1,0 +1,11 @@
+{
+  "id": "music",
+  "name": "音乐模块 · Phoenix Music Player",
+  "description": "LX Music 桌面版底子，独立进程、独立数据目录（%APPDATA%\\phoenix-music-player），随音乐模块自己的安装包更新。",
+  "kind": "exe",
+  "order": 1,
+  "path": "",
+  "args": [],
+  "name_en": "Music module · Phoenix Music Player",
+  "description_en": "Built on LX Music Desktop. Separate process and data folder (%APPDATA%\\phoenix-music-player), updated with the music module's own installer."
+}

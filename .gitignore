@@ -1,0 +1,35 @@
+# ---- 构建产物 ----
+release/
+vendor/lx-music-desktop/build/
+vendor/lx-music-desktop/dist/
+video/dist/
+console/dist/
+services/musicdl-server/build/
+services/musicdl-server/dist/
+services/musicdl-server/downloads/
+
+# ---- 依赖与虚拟环境 ----
+node_modules/
+**/node_modules/
+services/musicdl-server/.venv/
+__pycache__/
+*.pyc
+
+# ---- 上游仓库快照（按上游地址拉取，不随本仓库分发）----
+vendor/lx-music-desktop/.git/
+vendor/lx-music-desktop/.git-upstream/
+vendor/musicdl/
+
+# ---- 需自行下载/构建的二进制 ----
+# mpv 内核：见 docs/05-视频模块.md 的下载源，或运行 tools/fetch-mpv.ps1
+vendor/mpv/*.exe
+vendor/mpv/*.dll
+vendor/mpv/*.7z
+vendor/mpv/7zr.exe
+vendor/lx-music-desktop/phoenix-services/*.exe
+console/modules/search/*.exe
+
+# ---- 日志与临时文件 ----
+*.log
+*.blockmap
+docs/tmp-*

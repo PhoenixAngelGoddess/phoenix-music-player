@@ -1,0 +1,21 @@
+Phoenix Sub Player - third-party notice
+=======================================
+
+Playback core: mpv v0.42.0-269-gafd386480 (build tag 20261210)
+Built by: shinchiro / mpv-winbuild-cmake
+License: GNU General Public License version 2 or later (GPLv2+)
+Source code: https://github.com/mpv-player/mpv
+Build scripts: https://github.com/shinchiro/mpv-winbuild-cmake
+License text: LICENSE-GPL-2.0.txt in this folder
+
+mpv links against FFmpeg (LGPL/GPL components), libplacebo, libass and other
+libraries; their notices are included in the mpv distribution and in
+https://github.com/mpv-player/mpv/blob/master/Copyright.
+
+Phoenix Sub Player ships mpv as an unmodified separate executable and drives it
+through its JSON IPC interface. Phoenix Studio's own shell code is licensed
+under MIT. No mpv code is modified or re-linked.
+
+Full corresponding source for the mpv binary is available from the upstream
+repositories above; Phoenix Studio will provide the exact source archive on
+request at the same version tag.

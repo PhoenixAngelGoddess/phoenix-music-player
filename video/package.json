@@ -1,0 +1,48 @@
+{
+  "name": "phoenix-sub-player",
+  "version": "1.0.0",
+  "description": "Phoenix Sub Player · 视频播放模块（mpv/FFmpeg 内核，独立进程）",
+  "main": "src/main.js",
+  "author": "Phoenix Studio",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "pack:setup": "electron-builder --win nsis --x64 --config build-config.cjs",
+    "pack:dir": "electron-builder --win dir --x64 --config build-config.cjs"
+  },
+  "build": {
+    "appId": "studio.phoenix.subplayer",
+    "productName": "Phoenix Sub Player",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../vendor/mpv",
+        "to": "mpv",
+        "filter": [
+          "**/*",
+          "!*.7z"
+        ]
+      }
+    ],
+    "asar": true,
+    "npmRebuild": false,
+    "win": {
+      "icon": "../vendor/lx-music-desktop/resources/icons/icon.ico",
+      "legalTrademarks": "Phoenix Studio"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "Phoenix Sub Player",
+      "language": "2052"
+    }
+  }
+}

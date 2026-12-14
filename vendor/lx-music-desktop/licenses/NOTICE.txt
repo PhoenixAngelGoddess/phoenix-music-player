@@ -1,0 +1,21 @@
+Phoenix Music Player
+Copyright (c) 2026 Phoenix Studio
+
+本产品包含由 lyswhut（落雪无痕）开发的 LX Music 桌面版代码，依据 Apache License 2.0 使用。
+This product includes software developed by lyswhut (LX Music,
+https://github.com/lyswhut/lx-music-desktop), used under the Apache License 2.0.
+
+修改说明 / Modifications:
+- 产品更名为 Phoenix Music Player，替换应用图标、窗口标题与界面主题（凤凰黑金主题）。
+- 新增「设置 - 关于」中的上游项目与许可证清单。
+- 调整默认数据目录与自定义协议标识（phoenixmusic）。
+- 后续版本将以独立进程方式对接 musicdl 搜索下载服务。
+
+上游项目 / Upstream projects:
+1. LX Music 桌面版 — lyswhut — Apache-2.0 — https://github.com/lyswhut/lx-music-desktop
+2. LX Music 移动版 — lyswhut — Apache-2.0 — https://github.com/lyswhut/lx-music-mobile
+3. Any Listen — any-listen — AGPL-3.0（含禁止商用附加条款，本项目未包含其代码）— https://github.com/any-listen/any-listen
+4. musicdl — CharlesPikachu — PolyForm Noncommercial 1.0.0（仅非商业用途，独立进程调用）— https://github.com/CharlesPikachu/musicdl
+5. Transub Player — dlsandy — 仓库未声明许可证，保留所有权利（本项目不分发其代码）— https://github.com/dlsandy/Transub-Player
+
+Apache License 2.0 全文见同目录 LICENSE 文件。

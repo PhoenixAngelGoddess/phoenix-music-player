@@ -1,0 +1,55 @@
+{
+  "name": "phoenix-console",
+  "version": "1.0.0",
+  "description": "Phoenix Studio 主控制台：只管启动各独立模块，不内嵌音乐或视频",
+  "main": "src/main.js",
+  "author": "PhoenixAngelGoddess",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "pack:setup": "electron-builder --win nsis --x64 --config build-config.cjs",
+    "pack:portable": "electron-builder --win portable --x64 --config build-config.cjs"
+  },
+  "devDependencies": {
+    "electron": "^43.8.13",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "studio.phoenix.console",
+    "productName": "Phoenix Console",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "modules",
+        "to": "modules"
+      }
+    ],
+    "asar": true,
+    "npmRebuild": false,
+    "win": {
+      "icon": "../vendor/lx-music-desktop/resources/icons/icon.ico",
+      "legalTrademarks": "Phoenix Studio",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "Phoenix Console",
+      "language": "2052"
+    },
+    "portable": {
+      "artifactName": "${productName}-v${version}-portable.${ext}"
+    }
+  }
+}
+
