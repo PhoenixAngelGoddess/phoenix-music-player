@@ -58,3 +58,12 @@
 ## English
 
 Free for personal use, Windows x64, three separate processes (music / video / console). Chinese and English builds are shipped as separate installers and portable packages; the UI language is locked at build time, so neither build mixes languages. Video playback runs on an unmodified mpv child process; Transub Player is referenced for design only and its code is not used or redistributed. Full upstream license texts are bundled under `resources\licenses\`.
+
+---
+
+## 校验与文件名说明
+
+- 每个包的 SHA-256 见附件 `SHA256SUMS.txt`（格式 `哈希  文件名`）。
+- GitHub 上传时会把文件名中的空格自动转为 `.`，因此资产名形如 `Phoenix.Music.Player-v1.0.0-x64-Setup-zh.exe`。校验前把下载文件名改回 `SHA256SUMS.txt` 中记录的原名即可，哈希值不变。
+
+**Verification**: SHA-256 digests are attached in `SHA256SUMS.txt`. GitHub replaces spaces in asset names with dots; rename downloaded files to match the names in `SHA256SUMS.txt` before running `sha256sum -c`. Hashes are unaffected.
